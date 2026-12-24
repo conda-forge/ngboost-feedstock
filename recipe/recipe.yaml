@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ngboost
-  version: "0.7.0"
+  version: "0.7.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 21e39ca11e8ebee092d9ba255d303256e0cf46ceeabde68734d8103d40630ced
+  sha256: d2c02dc1bad91a4463e57cd4c7171aef9c3c3638ad5511562bd994841417ac2e
 
 build:
   number: 0
